@@ -1,36 +1,13 @@
-# Java Projects
+# ☕ Java Projects
 
-Welcome to my Java Projects repository!
+Core Java, OOP, networking and GUI applications.
 
-This repository contains the projects and practical applications I have developed using the Java programming language.
+| Project | Description | Concepts & tools |
+|---|---|---|
+| [CDM](CDM) | Console mini-DBMS for employee records with 13 operations | OOP, collections, static counters |
+| [FPU](FPU) | File Packer/Unpacker with a 100-byte header | File I/O, byte streams |
+| [Calculator](Calculator) | Desktop calculator | AWT, event listeners |
+| [Chat-Messenger](Chat-Messenger) | Client–server chat | Sockets, streams, JDBC |
 
-## 📂 Repository Structure
-
-### Core Java
-Projects developed using core Java concepts and fundamentals.
-
-### OOP Projects
-Projects demonstrating object-oriented programming concepts such as classes, objects, inheritance, polymorphism, abstraction, and encapsulation.
-
-### Advanced Java
-Projects developed using advanced Java concepts and technologies.
-
-## 🎯 Purpose
-
-- Improve my Java programming skills.
-- Understand and apply object-oriented programming concepts.
-- Build practical applications using Java.
-- Improve logical thinking and problem-solving skills.
-
-## 🛠️ Technologies Used
-
-- Java
-- Object-Oriented Programming (OOP)
-
-## 📌 Projects
-
-I will keep adding new projects as I learn and practise more.
-
----
-
-**This repository is part of my programming and learning journey.**
+**Skills:** OOP (classes, encapsulation, constructors) · Java Collections · file handling · TCP sockets · AWT GUI · JDBC
+**Tools:** Java · AWT · java.net · java.io · java.sql
